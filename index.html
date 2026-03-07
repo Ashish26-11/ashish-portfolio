@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ashish Gangwar | Neon Portfolio</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  </head>
+  <body>
+    <div id="app">
+      <!-- Particle Background -->
+      <canvas id="bg-canvas"></canvas>
+      
+      <!-- Scanline Overlay -->
+      <div class="scanlines"></div>
+
+      <!-- Navigation -->
+      <nav id="navbar" class="glass-morph">
+        <div class="nav-content">
+          <a href="#" class="nav-logo neon-text-purple">AG.<span>IO</span></a>
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <div class="nav-status">
+            <span class="status-pulse"></span>
+            <span class="status-text">Available for Opportunities</span>
+          </div>
+        </div>
+      </nav>
+
+      <main>
+        <!-- Home / Hero Section -->
+        <section id="home" class="hero-section">
+          <div class="hero-content">
+            <h2 class="hero-pretitle">Hello, I'm</h2>
+            <h1 id="hero-name" class="neon-text-cyan glow-text">Ashish Gangwar</h1>
+            <div class="typewriter-container">
+              <span id="typewriter" class="neon-text-purple"></span>
+              <span class="cursor">|</span>
+            </div>
+            <p class="hero-tagline">Building real-world tech solutions through Web Development & AI/ML</p>
+            <div class="hero-ctas">
+              <a href="#projects" class="btn btn-outline-cyan">View Projects</a>
+              <!-- TODO: Replace with actual resume PDF link -->
+             <a href="/Ashish_newresume.pdf" download="Ashish_Gangwar_Resume.pdf" class="btn btn-solid-neon">⬇ Download Resume</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section-container">
+          <h2 class="section-title"><span class="neon-text-purple">//</span> About Me</h2>
+          <div class="about-grid">
+            <div class="about-text">
+              <p>I'm a B.Tech Computer Science student passionate about building real-world tech solutions through Web Development and AI/ML-based applications. I enjoy solving problems, learning new technologies quickly, and applying my skills to meaningful projects that create impact.</p>
+              <p>Currently seeking internships and entry-level roles in Software and Web Development.</p>
+            </div>
+            <div class="about-highlights">
+              <div class="highlight-card">
+                <i class="fas fa-graduation-cap"></i>
+                <span>B.Tech CSE @ SRMS CET&R (2023–2027)</span>
+              </div>
+              <div class="highlight-card">
+                <i class="fas fa-code"></i>
+                <span>Full-Stack Web Dev</span>
+              </div>
+              <div class="highlight-card">
+                <i class="fas fa-robot"></i>
+                <span>AI/ML & Generative AI</span>
+              </div>
+              <div class="highlight-card">
+                <i class="fas fa-trophy"></i>
+                <span>Hackathon Team Leader</span>
+              </div>
+              <div class="highlight-card">
+                <i class="fas fa-bolt"></i>
+                <span>Quick Learner & Adaptable</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section-container">
+          <h2 class="section-title"><span class="neon-text-cyan">//</span> Skills & Expertise</h2>
+          <div class="skills-grid">
+            <div class="skill-category">
+              <h3>Languages</h3>
+              <div class="skill-tags">
+                <span class="tag tag-cyan">Python</span>
+                <span class="tag tag-cyan">JavaScript</span>
+                <span class="tag tag-cyan">HTML</span>
+                <span class="tag tag-cyan">CSS</span>
+                <span class="tag tag-cyan">SQL</span>
+              </div>
+            </div>
+            <div class="skill-category">
+              <h3>Frameworks & Libraries</h3>
+              <div class="skill-tags">
+                <span class="tag tag-purple">React</span>
+                <span class="tag tag-purple">Node.js</span>
+                <span class="tag tag-purple">Express.js</span>
+                <span class="tag tag-purple">Pandas</span>
+                <span class="tag tag-purple">NumPy</span>
+              </div>
+            </div>
+            <div class="skill-category">
+              <h3>Tools & Technologies</h3>
+              <div class="skill-tags">
+                <span class="tag tag-cyan">Git</span>
+                <span class="tag tag-cyan">GitHub</span>
+                <span class="tag tag-cyan">VS Code</span>
+                <span class="tag tag-cyan">MongoDB</span>
+                <span class="tag tag-cyan">MySQL</span>
+                <span class="tag tag-cyan">REST APIs</span>
+                <span class="tag tag-cyan">Firebase</span>
+              </div>
+            </div>
+            <div class="skill-category">
+              <h3>AI/ML</h3>
+              <div class="skill-tags">
+                <span class="tag tag-purple">Generative AI</span>
+                <span class="tag tag-purple">RAG</span>
+                <span class="tag tag-purple">NLP</span>
+                <span class="tag tag-purple">Machine Learning</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section-container">
+          <h2 class="section-title"><span class="neon-text-purple">//</span> Experience</h2>
+          <div class="experience-card glass-morph neon-border-purple">
+            <div class="exp-header">
+              <div class="exp-company">
+                <h3>Developer Intern</h3>
+                <p class="neon-text-purple">Blithe Boom System Pvt. Ltd.</p>
+              </div>
+              <div class="exp-date">Feb 2026 – Apr 2026</div>
+            </div>
+            <ul class="exp-details">
+              <li>Designed and developed the Punara website with a responsive, user-friendly interface.</li>
+              <li>Planned system workflow features including user interaction modules and service selection.</li>
+              <li>Managed testing, optimization, and performance improvements.</li>
+            </ul>
+            <div class="exp-tags">
+              <span>React</span> <span>Node.js</span> <span>MongoDB</span> <span>UI/UX</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section-container">
+          <h2 class="section-title"><span class="neon-text-cyan">//</span> Projects</h2>
+          <div class="projects-grid" id="projects-container">
+            <!-- Project cards will be injected or hardcoded here -->
+          </div>
+        </section>
+
+        <!-- Certifications -->
+        <section id="certifications" class="section-container">
+          <h2 class="section-title"><span class="neon-text-purple">//</span> Certifications</h2>
+          <div class="certs-grid" id="certs-container">
+            <!-- Certification cards -->
+          </div>
+        </section>
+
+        <!-- Education -->
+        <section id="education" class="section-container">
+          <h2 class="section-title"><span class="neon-text-cyan">//</span> Education</h2>
+          <div class="education-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+            <div class="edu-card glass-morph">
+              <h3 class="neon-text-cyan">B.Tech - CSE</h3>
+              <p>SRMS College of Engineering, Technology & Research</p>
+              <p class="edu-date">2023 – 2027</p>
+              <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 0.5rem;">Relevant Coursework: Data Structures, Algorithms, Web Development, Database Systems</p>
+            </div>
+            <div class="edu-card glass-morph">
+              <h3 class="neon-text-cyan">Jingle Bells Public School</h3>
+              <p>Senior Secondary Education</p>
+              <p class="edu-date">2007 – 2022</p>
+              <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 0.5rem;">Completed primary to senior secondary education with strong academic foundation and co-curricular activities.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Languages -->
+        <section id="languages" class="section-container">
+          <h2 class="section-title"><span class="neon-text-cyan">//</span> Languages</h2>
+          <div class="skills-grid">
+            <div class="highlight-card">
+              <span>Hindi — Native</span>
+            </div>
+            <div class="highlight-card">
+              <span>English — Intermediate</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-container">
+          <h2 class="section-title"><span class="neon-text-purple">//</span> Get In Touch</h2>
+          <div class="contact-grid">
+            <div class="contact-info">
+              <div class="contact-card glass-morph">
+                <i class="fas fa-envelope"></i>
+                <p>ashishgangwar2611@gmail.com</p>
+              </div>
+              <div class="contact-card glass-morph">
+                <i class="fas fa-phone"></i>
+                <p>+91-8433298557</p>
+              </div>
+              <div class="contact-socials">
+                <a href="https://github.com/Ashish26-11" class="social-btn neon-border-cyan"><i class="fab fa-github"></i> GitHub</a>
+                <a href="https://linkedin.com/in/ashishgangwar" class="social-btn neon-border-purple"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+              </div>
+            </div>
+            <div id="contact-form" class="glass-morph">
+              <input type="text" placeholder="Name" required />
+              <input type="email" placeholder="Email" required />
+              <textarea placeholder="Message" rows="5" required></textarea>
+              <button type="submit" id="submit-btn" class="btn btn-solid-neon">Send Message</button>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>© 2026 Ashish Gangwar. Built with <span class="neon-text-cyan">Neon Aesthetics</span>.</p>
+        <div class="footer-links">
+          <a href="https://github.com/Ashish26-11" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com/in/ashishgangwar" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+          <a href="mailto:ashishgangwar2611@gmail.com"><i class="fas fa-envelope"></i></a>
+        </div>
+      </footer>
+    </div>
+    <!-- Using root main.js, not src/main.js -->
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
