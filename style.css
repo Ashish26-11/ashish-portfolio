@@ -636,3 +636,4 @@ nav {
     font-size: 2.2rem;
   }
 }
+.scanlines, #bg-canvas { pointer-events: none; }
