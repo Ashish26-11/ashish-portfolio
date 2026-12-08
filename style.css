@@ -467,6 +467,7 @@ nav {
   padding: 0.2rem 0.6rem;
   border-radius: 4px;
 }
+.experience-card { margin-bottom: 2rem; }
 
 /* Projects */
 .projects-grid {
